@@ -1,0 +1,38 @@
+# IPT
+
+The Integrated Publishing Toolkit is an open source tool used to publish biodiversity datasets to the GBIF network.
+
+## IPT instances hosted by gbif.no
+
+| IPT instance|Server|Data directory|
+| ------------|------|--------------|
+| [gbif.no](https://data.gbif.no/ipt/) | nhmbif | /site/gbif/ipt |
+| [gbif.no sandbox](https://data.gbif.no/ipt-sandbox/) | nhmbif | /site/gbif/sandbox |
+
+## Norwegian IPT instances not hosted by gbif.no (incomplete list)
+
+|IPT instance|Managing node|
+|------------|-------------|
+|[NINA Data Registry](http://data.nina.no:8080/ipt/)|NINA|
+
+## IPT upgrades
+
+* Make sure to back up the data directories – `/site/gbif/ipt` and `/site/gbif/sandbox`
+* Download the [Latest version of the IPT](https://gbif.org/ipt/)
+* Upload the latest version of the .war file (ipt-x-x-x.war) using the tomcat web interface
+** Alternatively, stop tomcat (`service tomcat stop`, copy the latest version of the IPT (ipt-x.x.x.war) to `/var/lib/tomcat/webapps/ipt-sandbox.war` and `/var/lib/tomcat/webapps/ipt.war` and restart tomcat (`service tomcat start`)
+* Follow the on-screen instructions [here](https://data.gbif.no/ipt) and [here](https://data.gbif.no/ipt-sandbox) to complete the upgrade
+
+## Troubleshooting
+
+### Help, the IPT is down!
+
+* Is tomcat running? If not, do `service tomcat start`
+* Is lighttpd running? If not, do `lighttpd -f /etc/lighttpd/lighttpd.conf`
+
+### IPT/Tomcat is not allowed to write to the IPT data directory
+
+Probably an SELinux thing - try the following:
+
+* `grep tomcat /var/log/audit/audit.log | audit2allow -M ipt`
+* `semodule -i ipt.pp`
