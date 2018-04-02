@@ -23,6 +23,8 @@ The Integrated Publishing Toolkit is an open source tool used to publish biodive
 ** Alternatively, stop tomcat (`service tomcat stop`, copy the latest version of the IPT (ipt-x.x.x.war) to `/var/lib/tomcat/webapps/ipt-sandbox.war` and `/var/lib/tomcat/webapps/ipt.war` and restart tomcat (`service tomcat start`)
 * Follow the on-screen instructions [here](https://data.gbif.no/ipt) and [here](https://data.gbif.no/ipt-sandbox) to complete the upgrade
 
+* If the IPT instance needs to grab data from SQLite, add the JDBC driver as explained  [here](https://github.com/gbif/ipt/wiki/IPT2DatabaseConnection.wiki)
+
 ## Troubleshooting
 
 ### Help, the IPT is down!
