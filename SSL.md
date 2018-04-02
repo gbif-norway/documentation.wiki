@@ -1,0 +1,9 @@
+# SSL
+
+We use Let's Encrypt for SSL certificates, as it easily allows us to automate certificate renewals.
+
+## Renewing certificates
+
+Automatical certificate renewal for data.gbif.no and archive.gbif.no is done using [dehydrated](https://github.com/lukas2511/dehydrated).
+
+Everything should just happen automatically (on the 1st of every month), but if something goes wrong, simply run `/opt/bin/renew` to renew the certificates. This script will also concatenate privkey.pem and cert.pem so lighttpd can use the certificates.
