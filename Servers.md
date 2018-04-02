@@ -1,8 +1,8 @@
 Most of the gbif.no services run on a pair of virtual servers – nhmbif and nhm-ala01.
 
-# nhmbif
+# nhmbif (data.gbif.no)
 
-Virtual machine running RHEL 7.3
+Virtual machine running RHEL 7.3.
 
 ## Services
 
@@ -19,3 +19,7 @@ The following services are provided on nhmbif (this list is probably incomplete)
 * MySQL (for specify databases and some IPT datasets
 * dwclean. Grabs data from MUSIT, cleans it and delivers it to our IPT.
 * sgraf (???)
+
+# nhm-ala01 (archive.gbif.no)
+
+...
