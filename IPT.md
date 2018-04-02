@@ -1,5 +1,3 @@
-# IPT
-
 The Integrated Publishing Toolkit is an open source tool used to publish biodiversity datasets to the GBIF network.
 
 ## IPT instances hosted by gbif.no
