@@ -12,6 +12,7 @@ The Integrated Publishing Toolkit is an open source tool used to publish biodive
 |IPT instance|Managing node|
 |------------|-------------|
 |[NINA Data Registry](http://data.nina.no:8080/ipt/)|NINA|
+|[ADB IPT](https://ipt.artsdatabanken.no/ipt/)|Artsdatabanken|
 
 ## IPT upgrades
 
