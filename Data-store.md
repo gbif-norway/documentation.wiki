@@ -4,3 +4,4 @@ We're currently moving towards a simpler data storage architecture – a "canoni
 
 * Write something about the decision to move in this direction – what are the downsides, why is this still better than what we used to do
 * Adding new datasets, how updates are handled, how simple versioning of records is used to purge deleted records from the IPT export but not the resolver
+* Troubleshooting/FAQ
