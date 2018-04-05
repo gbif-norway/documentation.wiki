@@ -19,6 +19,7 @@ The following services are provided on nhmbif (this list is probably incomplete)
 * MySQL (for specify databases and some IPT datasets
 * dwclean. Grabs data from MUSIT, cleans it and delivers it to our IPT.
 * sgraf (???)
+* nhm2.uio.no (**Should be moved to a separate VM as soon as possible**)
 
 # nhm-ala01 (archive.gbif.no)
 
