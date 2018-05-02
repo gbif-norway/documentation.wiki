@@ -1,6 +1,6 @@
 While most data is published through various [IPT] instances, we also use the GBIF API to publish DwC-A files created using other tools.
 
-= endpoint.py
+## endpoint.py
 
 endpoint.py is a simple tool for interacting with the GBIF registry API through the command line:
 
