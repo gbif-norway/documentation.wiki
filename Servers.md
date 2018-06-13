@@ -16,7 +16,7 @@ The following services are provided on data.gbif.no:
 * MySQL (for specify databases and some IPT datasets
 * dwclean. Grabs data from MUSIT, cleans it and delivers it to our IPT.
 
-# nhm-ala01 (archive.gbif.no)
+# archive.gbif.no
 
 * Automatic data archiving
 * ALA sandbox
