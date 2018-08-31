@@ -1,15 +1,13 @@
-We're currently moving towards a simpler data storage architecture – a "canonical" data store and a queryable document store.
+Currently, data is stored in up to three places:
 
-## Data store (notes to be expanded upon)
+* The resolver's database
+* Elasticsearch, indexed for fast querying
+* MySQL, for anything that needs to be accessed by the IPT
 
-- dwc (DwC terms, for speed and IPT access)
-- annotations
-- auxiliary
+# Adding a new dataset
 
-## TODO 
+As long as a new dataset is added to one of the Norwegian IPTs, it should also show up in the resolver and the elasticsearch index eventually (assuming that it uses proper occurrenceIDs/eventIDs/etc).
 
-* Write something about the decision to move in this direction – what are the downsides, why is this still better than what we used to do
-* UUIDs ("occurrenceIDs") as database keys – why it's a bad idea and why we still do it
-* Adding new datasets, how updates are handled, how simple versioning of records is used to purge deleted records from the IPT export but not the resolver
-* Data from other (Norwegian) nodes
-* Troubleshooting/FAQ
+To add a new dataset to the resolver and search index immediately, you can issue the following command:
+
+`plzresolve -D <dataset uuid> -e -d /gbif/resolver-n/resolver.db <url or filename of darwin core archive>`
