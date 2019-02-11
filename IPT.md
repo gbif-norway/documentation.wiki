@@ -37,3 +37,5 @@ Probably an SELinux thing - try the following:
 
 * `grep tomcat /var/log/audit/audit.log | audit2allow -M ipt`
 * `semodule -i ipt.pp`
+
+More information about [SELinux](https://www.uio.no/tjenester/it/maskin/linux/hjelp/drift/selinux.html) from the university IT department [USIT](https://www.uio.no/english/services/it/).
