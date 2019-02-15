@@ -4,8 +4,8 @@ The Integrated Publishing Toolkit is an open source tool used to publish biodive
 
 | IPT instance|Server|Data directory|
 | ------------|------|--------------|
-| [gbif.no](https://data.gbif.no/ipt/) | nhmbif | /site/gbif/ipt |
-| [gbif.no sandbox](https://data.gbif.no/ipt-sandbox/) | nhmbif | /site/gbif/sandbox |
+| [gbif.no](https://data.gbif.no/ipt/) | nhmbif | /gbif/ipt |
+| [gbif.no sandbox](https://data.gbif.no/ipt-sandbox/) | nhmbif | /gbif/sandbox |
 
 ## Norwegian IPT instances not hosted by gbif.no (incomplete list)
 
@@ -16,7 +16,7 @@ The Integrated Publishing Toolkit is an open source tool used to publish biodive
 
 ## IPT upgrades
 
-* Make sure to back up the data directories – `/site/gbif/ipt` and `/site/gbif/sandbox`
+* Make sure to back up the data directories – `/gbif/ipt` and `/gbif/sandbox`
 * Download the [Latest version of the IPT](https://gbif.org/ipt/)
 * Upload the latest version of the .war file (ipt-x-x-x.war) using the tomcat web interface
 ** Alternatively, stop tomcat (`service tomcat stop`, copy the latest version of the IPT (ipt-x.x.x.war) to `/var/lib/tomcat/webapps/ipt-sandbox.war` and `/var/lib/tomcat/webapps/ipt.war` and restart tomcat (`service tomcat start`)
