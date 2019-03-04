@@ -1,6 +1,6 @@
 # data.gbif.no
 
-Virtual machine running RHEL 7.3.
+Virtual machine running RHEL 7.3. Tomcat runs the IPT, the IPT sandbox and the IPT test are in /var/lib/tomcat/webapps. LightHTTPD runs /gbif/dugnad and /gbif/resolver-n/ (both the resolver and the resolver search). 
 
 ## Services
 
