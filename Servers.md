@@ -20,5 +20,5 @@ The following services are provided on data.gbif.no:
 
 Virtual machine running RHEL 7.3, provided by USIT. 
 
-* Automatic data archiving
-* ALA sandbox (not yet installed)
+* Automatic data archiving archive.gbif.no
+* ALA sandbox (not yet installed) nhm-ala01.uio.no
