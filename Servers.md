@@ -27,3 +27,7 @@ Virtual machine running RHEL 7.3, provided by USIT.
 
 * Automatic data archiving archive.gbif.no
 * ALA sandbox (not yet installed) nhm-ala01.uio.no
+
+## Troubleshooting
+
+If you create a database or a folder in the lighttpd web directory (on the data.gbif.no it is /gbif/www/) and restart the server, and you get a 403, you can `restorecon -Rv mydirectory` and it might(!) fix it. You could also try copying a folder which is working, and removing the contents.
