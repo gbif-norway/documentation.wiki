@@ -12,6 +12,7 @@ The following services are provided on data.gbif.no:
 * [Norwegian GBIF data from nodes outside Norway](https://data.gbif.no/repatriated/)
 * [GBIF.no's IPT instance](https://data.gbif.no/ipt/)
 * [GBIF.no's sandbox IPT](https://data.gbif.no/ipt-sandbox/)
+* [GBIF.no's test IPT](https://data.gbif.no/ipt-test/) Data dir /srv/datadir
 * [The GBIF.no resolver](https://data.gbif.no/resolver/)
 * MySQL (for specify databases and some IPT datasets
 * dwclean. Grabs data from MUSIT, cleans it and delivers it to our IPT.
