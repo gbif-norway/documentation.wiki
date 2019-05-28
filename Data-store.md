@@ -2,7 +2,7 @@ Currently, data is stored in up to three places:
 
 * The resolver's database
 * Elasticsearch, indexed for fast querying
-* MySQL, for anything that needs to be accessed by the IPT
+* MySQL (Actually MariaDB), for anything that needs to be accessed by the IPT
 
 # Adding a new dataset
 
