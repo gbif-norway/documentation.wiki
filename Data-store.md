@@ -3,7 +3,7 @@ Currently, data is stored in up to three places:
 * TokyoCabinet for the old resolver's database
 * Elasticsearch, indexed for fast querying
 * MySQL (Actually MariaDB), for anything that needs to be accessed by the IPT
-* PostgreSQL 11 for the new resolver. Note that IP tables don't exist on the OS, so use firewall-cmd --zone=public --add-port=5432/tcp --permanent and firewall-cmd --reload
+* PostgreSQL 11 for the new resolver. Note that IP tables don't exist on the OS, so check firewall-cmd --zone=public --add-port=5432/tcp --permanent and firewall-cmd --reload if there's a problem with access.
 
 # Adding a new dataset
 
