@@ -1,8 +1,9 @@
 Currently, data is stored in up to three places:
 
-* The resolver's database
+* TokyoCabinet for the old resolver's database
 * Elasticsearch, indexed for fast querying
 * MySQL (Actually MariaDB), for anything that needs to be accessed by the IPT
+* PostgreSQL 11 for the new resolver
 
 # Adding a new dataset
 
