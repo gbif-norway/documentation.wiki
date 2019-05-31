@@ -15,6 +15,7 @@ The following services are provided on data.gbif.no:
 * [GBIF.no's test IPT](https://data.gbif.no/ipt-test/) Data dir /srv/datadir
 * [The GBIF.no resolver](https://data.gbif.no/resolver/)
 * MySQL (for specify databases and some IPT datasets
+* Postgres server for our postgres databases.
 * dwclean. Grabs data from MUSIT, cleans it and delivers it to our IPT.
     * This occurs nightly with a cronjob. `sudo crontab -ls` shows /gbif/dwc/hax/musit-alt triggers it by calling /gbif/dwc/hax/musit and then /gbif/dwc/hax/musitsql. 
     * /gbif/dwc/hax/musit does the following: for every dataset that should get imported from MUSIT, curl + unzip the file, and then run /gbif/dwc/hax/kvern on each one. Added Apr 2019 - Also copies unzipped multimedia files to new folders
