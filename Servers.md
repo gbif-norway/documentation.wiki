@@ -28,7 +28,7 @@ The following services are provided on data.gbif.no:
 Virtual machine running RHEL 7.3, provided by USIT. 
 
 * Automatic data archiving archive.gbif.no. This is hosted on lighttpd (and something else?). Lighttpd is turned off at the moment, to turn it back on turn off the nginx reverse proxy (see below), and run `sudo systemctl start lighttpd`. 
-* nginx-proxy, which acts as a reverse proxy for all our docker containers. 
+* nginx-proxy, which acts as a reverse proxy for all our docker containers. It is itself a docker container. 
 
 ### About the nginx-proxy and the docker containers
 
@@ -37,8 +37,8 @@ There is a docker network (created by `sudo docker network create nginx-proxy`) 
 View docker containers (located in /srv/www) with `sudo docker container ls` and the same `sudo docker image ls` for images. 
 
 Our docker apps:
+  * nginx-proxy run using `sudo docker-compose up -d`
   * resolver-docker run using `sudo docker-compose -f docker-compose.prod.yml up -d --build`
-
 
 
 ## Troubleshooting
