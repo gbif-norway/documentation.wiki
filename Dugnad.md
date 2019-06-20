@@ -10,4 +10,4 @@ There are two dugnad portals running:
 * * Served by: 
 * * * Static files and .well-known served by lighttpd, which also acts as a reverse proxy and redirects all other traffic to localhost:8081
 * * * Uses the bottle framework which runs in dev mode on wsgiref WSGIServer, but is running on gunicorn in this app
-* * * Why are there two processes?
+* * Why are there two processes?
