@@ -13,3 +13,5 @@ endpoint.py is a simple tool for interacting with the GBIF registry API through 
 > $ endpoint.py -c b124e1e0-4755-430f-9eab-894f25a9b59c # Request a crawl
 
 The username and password can be set using the command line switches `-u` and `-p` or using the environment variables `GBIF_USERNAME` and `GBIF_PASSWORD`.
+
+Note: endpoint.py does not seem to be present in github or on any of the GBIF.no servers (Aug 2019)
