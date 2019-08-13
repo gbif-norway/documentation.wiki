@@ -34,7 +34,7 @@ Virtual machine running RHEL 7.3, provided by USIT.
 
 There is a docker network (created by `sudo docker network create nginx-proxy`) which needs to be in every docker-compose.yml file. Every time a new Docker container is added to this network, nginx-proxy sees the event through the socket, automatically creates the configuration file needed to route traffic, and restarts nginx to make the changes available immediately. The nginx-proxy looks for docker containers with the VIRTUAL_HOST variable enabled. In that variable you specify the destination, like blog.example.com or app.example.com. The proxy will see that person A has requested blog.example.com and will route/proxy their request to the correct container.
 
-View docker containers (located in /srv/www) with `sudo docker container ls` and the same `sudo docker image ls` for images. 
+View docker containers (located in /nhm-ala/docker-www) with `sudo docker container ls` and the same `sudo docker image ls` for images. /nhm-ala/docker-data is the data directory for docker (can become very large).
 
 Our docker apps:
   * nginx-proxy run using `sudo docker-compose up -d`
