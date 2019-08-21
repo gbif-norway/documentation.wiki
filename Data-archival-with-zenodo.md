@@ -3,6 +3,9 @@ Datasets should be archived directly into Zenodo. The metadata published to GBIF
 
 
 Previously, data archiving was done in GitHub and Zenodo, and worked as follows:
+
+---
+
 Data archiving in GitHub & Zenodo require each dataset to be in a separate repositry
 https://guides.github.com/activities/citable-code/
 
