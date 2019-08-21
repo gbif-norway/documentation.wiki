@@ -1,10 +1,10 @@
-# Norwegian datasets published in GBIF
-About the archive for Norwegian datasets published in GBIF
+# Archival of datasets published to GBIF
+Datasets should be archived directly into Zenodo. The metadata published to GBIF should link to the Zenodo archive, and the Zenodo archive should link back to the DOI provided to the dataset by GBIF.
 
+
+Previously, data archiving was done in GitHub and Zenodo, and worked as follows:
 Data archiving in GitHub & Zenodo require each dataset to be in a separate repositry
 https://guides.github.com/activities/citable-code/
-
-
 
 # Archive dataset with GitHub and Zenodo
 
