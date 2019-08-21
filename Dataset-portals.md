@@ -1,4 +1,4 @@
-Migrated from the helpdesk repository. Here is an update on the status for the dataset portals for the Norwegian museum collections (including also all other Norwegian datasets): https://data.gbif.no/datasets/
+Migrated from the helpdesk repository in 2018: Here is an update on the status for the dataset portals for the Norwegian museum collections (including also all other Norwegian datasets): https://data.gbif.no/datasets/
 
 GBIF-Norway has since long more tasks (larger mandate) than the corresponding staff members allows for. With the current staff turnover some services such as the dataset portals will unfortunately be put on hold. We hope that the basic functionality will be operative, but in the case of even minor issues, the dataset portals might be offline for longer periods - starting from the autumn of 2018.
 
