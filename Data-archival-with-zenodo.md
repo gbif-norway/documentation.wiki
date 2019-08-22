@@ -1,5 +1,8 @@
 # Archival of datasets published to GBIF
-Datasets should be archived directly into Zenodo. The metadata published to GBIF should link to the Zenodo archive, and the Zenodo archive should link back to the DOI provided to the dataset by GBIF.
+Datasets should be archived directly into Zenodo. 
+* The metadata published to GBIF should link to the Zenodo archive, and the Zenodo archive should link back to the DOI provided to the dataset by GBIF. 
+* Add any datasets archived to the GBIF-Norway group.
+* Use the helpdesk@gbif.no account to upload datasets so they are not linked to your personal account. 
 
 
 Previously, data archiving was done in GitHub and Zenodo, and worked as follows:
