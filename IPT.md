@@ -39,3 +39,5 @@ Probably an SELinux thing - try the following:
 * `semodule -i ipt.pp`
 
 More information about [SELinux](https://www.uio.no/tjenester/it/maskin/linux/hjelp/drift/selinux.html) from the university IT department [USIT](https://www.uio.no/english/services/it/).
+
+A good guide to troubleshooting is here: https://www.serverlab.ca/tutorials/linux/administration-linux/troubleshooting-selinux-centos-red-hat/
