@@ -40,4 +40,10 @@ Probably an SELinux thing - try the following:
 
 More information about [SELinux](https://www.uio.no/tjenester/it/maskin/linux/hjelp/drift/selinux.html) from the university IT department [USIT](https://www.uio.no/english/services/it/).
 
+### IPT/Tomcat can no longer access MariaDB/MySQL (jdbc connection error)
+
+Also probably SELinux
+
+* `sealert -a /var/log/audit/audit.log` Will display a list of apps that selinux is blocking, and provide instructions on how to give the apps permissions/access
+
 A good guide to troubleshooting is here: https://www.serverlab.ca/tutorials/linux/administration-linux/troubleshooting-selinux-centos-red-hat/
