@@ -22,6 +22,7 @@ The following services are provided on data.gbif.no:
         * /gbif/dwc/hax/kvern runs /gbif/dwc/bin/dwclean (a cleaning script) and then copies the text file results of the cleaning script into new folders
     * /gbif/dwc/hax/musitsql runs /opt/bin/csvimport on each of the cleaned text files. Added Apr 2019 - Also runs /opt/bin/csvimport-multimedia which makes a multimedia database table
     * /opt/bin/csvimport adds the cleaned text file result into a database table
+    * Now decommissioned as it kept excluding data it shouldn't. Instead IPT connects directly to the MUSIT database.
 * [Dataset overview page](https://data.gbif.no/overview/index.html)
     * /gbif/www/overview uses https://github.com/gbif-norway/dataset-overview-table to generate an overview table of datasets of Norway, similar to https://www.gbif.org/dataset/search?publishing_country=NO only showing more information and in tabular form
 
