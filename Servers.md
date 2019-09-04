@@ -18,16 +18,10 @@ Virtual machine running RHEL 7.3. Tomcat runs the IPT, the IPT sandbox and the I
 
 ## Services
 
-The following services are provided on data.gbif.no:
+In addition to the above table, the following services are provided on data.gbif.no:
 
-* [Annotation & transcriptions (dugnad)](https://data.gbif.no/dugnad/)
-* [A simple geolocation service](https://data.gbif.no/kart/)
-* [DwCexcel](https://data.gbif.no/dwcexcel/)
-* [Norwegian GBIF data from nodes outside Norway](https://data.gbif.no/repatriated/)
-* [GBIF.no's IPT instance](https://data.gbif.no/ipt/)
 * [GBIF.no's sandbox IPT](https://data.gbif.no/ipt-sandbox/)
 * [GBIF.no's test IPT](https://data.gbif.no/ipt-test/) Data dir /srv/datadir
-* [The GBIF.no resolver](https://data.gbif.no/resolver/)
 * MySQL (for specify databases and some IPT datasets
 * Postgres server for our postgres databases, location is /gbif/pgdata/11/data/, not /var/lib/pgsql/11
 * dwclean. Grabs data from MUSIT, cleans it and delivers it to our IPT.
@@ -37,9 +31,6 @@ The following services are provided on data.gbif.no:
     * /gbif/dwc/hax/musitsql runs /opt/bin/csvimport on each of the cleaned text files. Added Apr 2019 - Also runs /opt/bin/csvimport-multimedia which makes a multimedia database table
     * /opt/bin/csvimport adds the cleaned text file result into a database table
     * Now decommissioned as it kept excluding data it shouldn't. Instead IPT connects directly to the MUSIT database.
-* [Dataset overview page](https://data.gbif.no/overview/index.html)
-    * /gbif/www/overview uses https://github.com/gbif-norway/dataset-overview-table to generate an overview table of datasets of Norway, similar to https://www.gbif.org/dataset/search?publishing_country=NO only showing more information and in tabular form. 
-    * It refreshes each day at 1AM (0 1 * * * /gbif/www/overview/overview.py >> /gbif/www/overview/index.html)
 
 # archive.gbif.no
 
