@@ -24,7 +24,8 @@ The following services are provided on data.gbif.no:
     * /opt/bin/csvimport adds the cleaned text file result into a database table
     * Now decommissioned as it kept excluding data it shouldn't. Instead IPT connects directly to the MUSIT database.
 * [Dataset overview page](https://data.gbif.no/overview/index.html)
-    * /gbif/www/overview uses https://github.com/gbif-norway/dataset-overview-table to generate an overview table of datasets of Norway, similar to https://www.gbif.org/dataset/search?publishing_country=NO only showing more information and in tabular form
+    * /gbif/www/overview uses https://github.com/gbif-norway/dataset-overview-table to generate an overview table of datasets of Norway, similar to https://www.gbif.org/dataset/search?publishing_country=NO only showing more information and in tabular form. 
+    * It refreshes each day at 1AM (0 1 * * * /gbif/www/overview/overview.py >> /gbif/www/overview/index.html)
 
 # archive.gbif.no
 
