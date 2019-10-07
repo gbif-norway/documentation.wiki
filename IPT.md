@@ -1,5 +1,7 @@
 The Integrated Publishing Toolkit is an open source tool used to publish biodiversity datasets to the GBIF network.
 
+We also host images for the https://www.gbif.org/dataset/88d6237c-fbce-4135-b509-0aeed1e4222e dataset at /gbif/www/static-images/klaus_hoiland
+
 ## IPT instances hosted by gbif.no
 
 | IPT instance|Server|Data directory|
