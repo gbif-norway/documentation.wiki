@@ -1,3 +1,5 @@
+Our servers are: data.gbif.uio.no  129.240.121.62 & nhm-ala01.uio.no  129.240.121.90, virtual machines running RHEL 7.3. We also have a Raspberry Pi raspberrypi.local used for running an IPT for GBIF IPT training in remote areas with limited internet access. 
+
 | Name                        | Hosted on | Description                                                                                                                                                                                            | URL                                                                     | Location on server                                                  | Git repo                                                                                               |
 |-----------------------------|-----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|---------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
 | OLD Dugnadsportal           | Lighttpd  | Crowdsourcing annotations & transcriptions for citizen science                                                                                                                                         | data.gbif.no/dugnad                                                     | /gbif/dugnad? /gbif/www/dugnad? /gbif/neodugnad?                    | bie@svindseth.jp:git/dugnad ? https://github.com/umeldt/dugnad ? https://github.com/gbif-norway/dugnad |
@@ -18,11 +20,7 @@
 
 Note: Automatic data archiving archive.gbif.no. This is hosted on lighttpd (and something else?). Lighttpd is turned off at the moment, to turn it back on turn off the nginx reverse proxy (see below), and run `sudo systemctl start lighttpd`. 
 
-# data.gbif.uio.no  129.240.121.62 & nhm-ala01.uio.no  129.240.121.90
-
-Virtual machines running RHEL 7.3. 
-
-## Databases
+# Databases
 
 In addition to the above table, the following services are provided on data.gbif.no:
 
@@ -33,7 +31,7 @@ In addition to the above table, the following services are provided on data.gbif
 
 * nginx-proxy, which acts as a reverse proxy for all our docker containers. It is itself a docker container. 
 
-### About the nginx-proxy and the docker containers
+## About the nginx-proxy and the docker containers
 
 There is a docker network (created by `sudo docker network create nginx-proxy`) which needs to be in every docker-compose.yml file. Every time a new Docker container is added to this network, nginx-proxy sees the event through the socket, automatically creates the configuration file needed to route traffic, and restarts nginx to make the changes available immediately. The nginx-proxy looks for docker containers with the VIRTUAL_HOST variable enabled. In that variable you specify the destination, like blog.example.com or app.example.com. The proxy will see that person A has requested blog.example.com and will route/proxy their request to the correct container.
 
@@ -43,10 +41,6 @@ Our docker apps:
   * nginx-proxy run using `sudo docker-compose up -d`
   * resolver-docker run using `sudo docker-compose -f docker-compose.prod.yml up -d --build`
 
-## Troubleshooting
+## Troubleshooting Lighttpd
 
 If you create a database or a folder in the lighttpd web directory (on the data.gbif.no it is /gbif/www/) and restart the server, and you get a 403, you can `restorecon -Rv mydirectory` and it might(!) fix it. You could also try copying a folder which is working, and removing the contents.
-
-# raspberrypi.local
-
-A Raspberry Pi used for running an IPT for GBIF IPT training in remote areas with limited internet access. 
