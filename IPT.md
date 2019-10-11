@@ -40,6 +40,8 @@ Probably an SELinux thing - try the following:
 * `grep tomcat /var/log/audit/audit.log | audit2allow -M ipt`
 * `semodule -i ipt.pp`
 
+To view audit log results in a human readable format with dates use ausearch: `grep -i tomcat /var/log/audit/audit.log | ausearch -i`
+
 More information about [SELinux](https://www.uio.no/tjenester/it/maskin/linux/hjelp/drift/selinux.html) from the university IT department [USIT](https://www.uio.no/english/services/it/).
 
 ### IPT/Tomcat can no longer access MariaDB/MySQL (jdbc connection error)
