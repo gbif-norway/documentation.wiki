@@ -29,7 +29,7 @@ In addition to the above table, the following services are provided on data.gbif
 
 # Docker on nhm-ala01.uio.no
 
-* nginx-proxy, which acts as a reverse proxy for all our docker containers. It is itself a docker container. 
+The nginx-proxy acts as a reverse proxy for all our docker containers. It is itself a docker container. In the same folder is the letsencrypt-nginx-proxy-companion for HTTPS. 
 
 ## About the nginx-proxy and the docker containers
 
@@ -39,7 +39,10 @@ View docker containers (located in /nhm-ala/docker-www) with `sudo docker contai
 
 Our docker apps:
   * nginx-proxy run using `sudo docker-compose up -d`
+  * ipt-test run using `sudo docker-compose up -d`
+  * ipt run using `sudo docker-compose up -d`
   * resolver-docker run using `sudo docker-compose -f docker-compose.prod.yml up -d --build`
+  * resolver-docker-populator run using `sudo docker-compose up -d` just used to populate the resolver, the population task still needs to get added as a scheduled task
 
 ## Troubleshooting Lighttpd
 
