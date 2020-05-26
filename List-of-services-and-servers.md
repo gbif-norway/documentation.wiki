@@ -3,7 +3,7 @@ Our servers are:
  * nhm-ala01.uio.no (129.240.121.90) - VM running RHEL 7.3 - our web server
  * also - a Raspberry Pi raspberrypi.local used for running an IPT for GBIF IPT training in remote areas with limited internet access. 
 
-# List of services
+# List of services
 See https://www.gbif.no/services/ for public list. Simple webpages are deployed using Github pages as soon as anything is pushed to the master branch. More complicated apps are deployed on the web server using docker (currently in the process of migrating some of these). 
 
 ## IPT Services
@@ -14,7 +14,7 @@ See https://www.gbif.no/services/ for public list. Simple webpages are deployed 
 | Test IPT                    | Web server - Docker    | Test IPT                                                                                    | ipt-test.gbif.no (nhm-ala01.uio.no)    | https://github.com/gbif-norway/ipt-test    |
 | Biodata IPT                 | Web server - Docker    | IPT used for the Biodata project                                                            | ipt-biodata.gbif.no (nhm-ala01.uio.no) | https://github.com/gbif-norway/ipt-biodata |
 
-## Non IPT services
+## Non-IPT Services
 | Name                   | Hosted on              | Description                                                                                                                                                                                                                                           | URL                                                  | -                  | Git                                                      |
 |------------------------|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|--------------------|----------------------------------------------------------|
 | NEW Dugnadsportalen    | Data server - Lighttpd | Updated version of the old one                                                                                                                                                                                                                        | dugnad.gbif.no                                       |                    | ?                                                        |
