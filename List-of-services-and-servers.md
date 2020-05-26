@@ -6,17 +6,15 @@ Our servers are:
 # List of services
 See https://www.gbif.no/services/ for public list. Simple webpages are deployed using Github pages as soon as anything is pushed to the master branch. More complicated apps are deployed on the web server using docker (currently in the process of migrating some of these). 
 
-## IPT services
-
+## IPT Services
 | Name                        | Hosted on | Description                                                                                 | URL                                    | Git repo                                   |
 |-----------------------------|-----------|---------------------------------------------------------------------------------------------|----------------------------------------|--------------------------------------------|
-| Klaus Hoiland static images | Web server - Docker    | Hosted images for https://www.gbif.org/dataset/88d6237c-fbce-4135-b509-0aeed1e4222e dataset | static.gbif.no/ipt-specimens           | [Not an app]                               |
+| Static images | Web server - Docker    | Hosted images for https://www.gbif.org/dataset/88d6237c-fbce-4135-b509-0aeed1e4222e Klaus Hoiland dataset | static.gbif.no/ipt-specimens           | [Not an app]                               |
 | IPT                         | Web server - Docker    | Primary production IPT                                                                      | ipt.gbif.no (nhm-ala01.uio.no)         | https://github.com/gbif-norway/ipt         |
 | Test IPT                    | Web server - Docker    | Test IPT                                                                                    | ipt-test.gbif.no (nhm-ala01.uio.no)    | https://github.com/gbif-norway/ipt-test    |
 | Biodata IPT                 | Web server - Docker    | IPT used for the Biodata project                                                            | ipt-biodata.gbif.no (nhm-ala01.uio.no) | https://github.com/gbif-norway/ipt-biodata |
 
 ## Non IPT services
-
 | Name                   | Hosted on              | Description                                                                                                                                                                                                                                           | URL                                                  | -                  | Git                                                      |
 |------------------------|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|--------------------|----------------------------------------------------------|
 | NEW Dugnadsportalen    | Data server - Lighttpd | Updated version of the old one                                                                                                                                                                                                                        | dugnad.gbif.no                                       |                    | ?                                                        |
@@ -27,6 +25,7 @@ See https://www.gbif.no/services/ for public list. Simple webpages are deployed 
 | Dataset overview       | Github pages           | JS page, served via vortex at https://gbif.no/datasets                                                                                                                                                                                                | https://gbif-norway.github.io/dataset-overview-table |                    | https://github.com/gbif-norway/dataset-overview-table    |
 | Radiolaria map         | Github pages           | Map of Kjell's collected radiolaria specimens for this dataset https://data.gbif.no/ipt/resource?r=radiolaria                                                                                                                                         | https://gbif-norway.github.io/radiolaria-map         |                    | https://github.com/gbif-norway/radiolaria-map            |
 | QR code generator      | Web server - Docker    | Used to generate QR code labels                                                                                                                                                                                                                       | https://qr.gbif.no                                   |                    | https://github.com/gbif-norway/qr-labels                 |
+| Static assets          | Web server - Docker    | Used to host some static assets, e.g. images for the IPT specimens, the Norvegiana data archive file, ...                                                                                                                                             |                                                      |                    |                                                          |
 
 # Databases
 
