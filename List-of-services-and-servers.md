@@ -1,7 +1,15 @@
 Our servers are: 
- * data.gbif.uio.no (129.240.121.62) - VM running RHEL 7.3 - our database server
- * nhm-ala01.uio.no (129.240.121.90) - VM running RHEL 7.3 - our web server
- * also - a Raspberry Pi raspberrypi.local used for running an IPT for GBIF IPT training in remote areas with limited internet access. 
+ * a Raspberry Pi raspberrypi.local used for running an IPT for GBIF IPT training in remote areas with limited internet access. 
+ * **data.gbif.uio.no** (129.240.121.62) - VM running RHEL 7.3 - our database server, runs:
+   * MySQL/MariaDB (for specify databases and some IPT datasets)
+   * Postgres server for our postgres databases, location is /gbif/pgdata/11/data/, not /var/lib/pgsql/11
+ * **nhm-ala01.uio.no** (129.240.121.90) - VM running RHEL 7.3 - our web server
+   * Contains all complex web apps requiring server side processing on docker containers
+   * Uses [nginx-proxy](https://github.com/gbif-norway/nginx-proxy) as a reverse proxy for all docker containers
+      * Requires docker network (`sudo docker network create nginx-proxy`), must be included in all docker container docker-compose.yml files
+      * Whenever a new Docker container is added to this network, nginx-proxy sees the event through the socket, automatically creates the configuration file needed to route traffic, and restarts nginx to make the changes available immediately. The nginx-proxy looks for docker containers with the VIRTUAL_HOST variable enabled. In that variable you specify the destination, like blog.example.com or app.example.com. The proxy will see that person A has requested blog.example.com and will route/proxy their request to the correct container.
+   * Uses letsencrypt-nginx-proxy-companion(https://github.com/gbif-norway/nginx-proxy) for HTTPS
+   * View docker containers (located in /nhm-ala/docker-www) with `sudo docker container ls` and the same `sudo docker image ls` for images. /nhm-ala/docker-data is the data directory for docker (can become very large).
 
 # List of services
 See https://www.gbif.no/services/ for public list. Simple webpages are deployed using Github pages as soon as anything is pushed to the master branch. More complicated apps are deployed on the web server nhm-ala01.uio.no using docker (currently in the process of migrating some of these). 
@@ -25,23 +33,6 @@ See https://www.gbif.no/services/ for public list. Simple webpages are deployed 
 | Radiolaria map         | Github pages           | Map of Kjell's collected radiolaria specimens for this dataset https://data.gbif.no/ipt/resource?r=radiolaria                                                                                                                                         | https://gbif-norway.github.io/radiolaria-map         | https://github.com/gbif-norway/radiolaria-map            |
 | QR code generator      | Web server - Docker    | Used to generate QR code labels                                                                                                                                                                                                                       | https://qr.gbif.no                                   | https://github.com/gbif-norway/qr-labels                 |
 | Static assets          | Web server - Docker    | Used to host some static assets, e.g. images for the IPT specimens, the Norvegiana data archive file, ...                                                                                                                                             | https://static.gbif.no                               | https://github.com/gbif-norway/static-assets             |
-
-# Databases
-
-The following databases are provided on data.gbif.no:
-
-* MySQL (for specify databases and some IPT datasets
-* Postgres server for our postgres databases, location is /gbif/pgdata/11/data/, not /var/lib/pgsql/11
-
-# Docker on nhm-ala01.uio.no
-
-The nginx-proxy acts as a reverse proxy for all our docker containers. It is itself a docker container. In the same folder is the letsencrypt-nginx-proxy-companion for HTTPS. 
-
-## About the nginx-proxy and the docker containers
-
-There is a docker network (created by `sudo docker network create nginx-proxy`) which needs to be in every docker-compose.yml file. Every time a new Docker container is added to this network, nginx-proxy sees the event through the socket, automatically creates the configuration file needed to route traffic, and restarts nginx to make the changes available immediately. The nginx-proxy looks for docker containers with the VIRTUAL_HOST variable enabled. In that variable you specify the destination, like blog.example.com or app.example.com. The proxy will see that person A has requested blog.example.com and will route/proxy their request to the correct container.
-
-View docker containers (located in /nhm-ala/docker-www) with `sudo docker container ls` and the same `sudo docker image ls` for images. /nhm-ala/docker-data is the data directory for docker (can become very large).
 
 # Deprecated and old services
 
