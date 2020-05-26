@@ -4,7 +4,7 @@ Our servers are:
  * also - a Raspberry Pi raspberrypi.local used for running an IPT for GBIF IPT training in remote areas with limited internet access. 
 
 # List of services
-See https://www.gbif.no/services/ for public list. Simple webpages are deployed using Github pages as soon as anything is pushed to the master branch. More complicated apps are deployed on the web server using docker (currently in the process of migrating some of these). 
+See https://www.gbif.no/services/ for public list. Simple webpages are deployed using Github pages as soon as anything is pushed to the master branch. More complicated apps are deployed on the web server nhm-ala01.uio.no using docker (currently in the process of migrating some of these). 
 
 ## IPT Services
 | Name                        | Hosted on | Description                                                                                 | URL                                    | Git repo                                   |
