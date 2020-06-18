@@ -13,21 +13,26 @@ These are the following datasets:
 
 ## How the datasets are organised
 
-* The records in these datasets (* apart from the Mammal and Bird datasets) may possibly have _some_ duplicate records in the non-DNA datasets. This is because the DNA collections are partially made up of DNA samples from the specimens. 
+* The records in these datasets (* apart from the Mammal and Bird datasets) **may possibly have _some_ duplicate records in the non-DNA datasets**. This is because the DNA collections are partially made up of DNA samples from the specimens in the main collections, which may sometimes be published separately on GBIF. 
 
-* Tissue samples are curated as separate collection objects from the specimen they are taken from (kept in different locations etc), and so are assigned individual occurrenceIDs - i.e. identifiers for each individual item (tissue sample, DNA extract, etc) belonging to a record/accession. 
+* Tissue samples are curated as separate collection objects from the specimen they are taken from (kept in different locations etc), and so **are assigned individual occurrenceIDs** - i.e. identifiers for each individual item (tissue sample, DNA extract, etc) belonging to a record/accession. 
 
-* This means that each sample has a row in the occurrence table. Think of occurrenceID more as identifying a piece of evidence for a species occurrence than the actual species occurrence itself.
+    * This means that each sample has a row in the occurrence table. **Think of occurrenceID more as identifying a piece of evidence for a species occurrence than the actual species occurrence itself.**
 
-* Occurrence records from the "same individual" (i.e. the same occurrence of an organism in space and time) have the same organismID in the simpledwc file and are also linked together through the resource relationship file. 
+* Occurrence records from the "same individual" (i.e. the same occurrence of an organism in space and time) have **the same organismID** in the simpledwc file and are also linked together through the resource relationship file. 
 
 * The resource relationship file may seem to sometimes contain discrepancies. However, these can usually be explained: 
-* * AccNo NHMO-DFH-782 have totally 7 items registered in Corema; 6 different tissue samples and 1 DNA extract
-* * The DNA extract, NHMO-DFH-782/7-D, has been extracted from NHMO-DFH-782/6-T, and hence this relationship appears in the resourceRelationship; however, as there is no link between any of the other items, apart from them all belonging to the same accession/individual, no further entries appear in the resourceRelationship
-* * Further, item 6 (.../6-T) was consumed during the extraction and therefore have status = Empty. As the data exported to GBIF (and others) only contain information on existing items, this one item is not included in the dataset – hence the apparent non-existance of this item
+    * AccNo NHMO-DFH-782 have totally 7 items registered in Corema; 6 different tissue samples and 1 DNA extract
+    * The DNA extract, NHMO-DFH-782/7-D, has been extracted from NHMO-DFH-782/6-T, and hence this relationship appears in the resourceRelationship; however, as there is no link between any of the other items, apart from them all belonging to the same accession/individual, no further entries appear in the resourceRelationship
+    * Further, item 6 (.../6-T) was consumed during the extraction and therefore have status = Empty. As the data exported to GBIF (and others) only contain information on existing items, this one item is not included in the dataset – hence the apparent non-existance of this item
 
 ## The publication workflow 
 
-The Corema server has a scheduled task which runs to create exports for each collection. The exports are DwC archive files, and a script on the server transfers them via sftp to the relevant folder on the GBIF Norway IPT server. Currently the SFTP transfer happens with my user account (rukayasj), but this should change in the future. 
+The Corema server has a scheduled task which runs to create exports for each collection. 
+
+The exports are DwC archive files, and a script on the server transfers them via sftp to the relevant folder on the GBIF Norway IPT server. 
+
+Currently the SFTP transfer happens with an individual UiO employee's account (rukayasj), but this should change in the future. 
+
 The DwC archive files are unzipped in the source folders for each dataset on the IPT server, and thus the IPT automatically publishes them each week without any manual intervention.
 
