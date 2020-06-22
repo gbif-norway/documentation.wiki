@@ -17,6 +17,12 @@ These are the following datasets:
 
 * Tissue samples are curated as separate collection objects from the specimen they are taken from (kept in different locations etc), and so **are assigned individual occurrenceIDs** - i.e. identifiers for each individual item (tissue sample, DNA extract, etc) belonging to a record/accession. 
 
+    * A great tit captured in a mist net at Tøyen on 19.06.2020 will be registered as one accession (=record) in our collection database; this record will hold info about species, locality, date, ring number, etc.
+
+    * Let’s say I took a blood sample, a sperm sample and a feather sample from the bird before I released it; each of these samples will then be registered as “sub-records” on the main record created above (what we call “items”)
+
+    * This one bird will then appear as three points in Artskart
+
     * This means that each sample has a row in the occurrence table. **Think of occurrenceID more as identifying a piece of evidence for a species occurrence than the actual species occurrence itself.**
 
 * Occurrence records from the "same individual" (i.e. the same occurrence of an organism in space and time) have **the same organismID** in the simpledwc file and are also linked together through the resource relationship file. 
