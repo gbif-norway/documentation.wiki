@@ -13,15 +13,16 @@ These are the following datasets:
 
 ## How the datasets are organised
 
-* The records in these datasets (* apart from the Mammal and Bird datasets) **may possibly have _some_ duplicate records in the non-DNA datasets**. This is because the DNA collections are partially made up of DNA samples from the specimens in the main collections, which may sometimes be published separately on GBIF. 
+* The records in these datasets (* apart from the Mammal and Bird datasets) **may possibly have _some_ duplicate records in the non-DNA datasets**. This is because the DNA collections are partially made up of DNA samples from the specimens in the main collections, which may sometimes be published separately on GBIF. Additionally, some DNA samples are taken from living organisms in the wild, which are then released and do not become museum specimens.
 
-* Tissue samples are curated as separate collection objects from the specimen they are taken from (kept in different locations etc), and so **are assigned individual occurrenceIDs** - i.e. identifiers for each individual item (tissue sample, DNA extract, etc) belonging to a record/accession. 
-
+* Multiple tissue samples are often taken from a specimen:
     * A great tit captured in a mist net at Tøyen on 19.06.2020 will be registered as one accession (=record) in our collection database; this record will hold info about species, locality, date, ring number, etc.
 
     * Let’s say I took a blood sample, a sperm sample and a feather sample from the bird before I released it; each of these samples will then be registered as “sub-records” on the main record created above (what we call “items”)
 
-    * This one bird will then appear as three points in Artskart
+    * This one bird will then appear as three points on the map in Artskart/GBIF
+
+* Tissue samples are curated as separate collection objects from the specimen they are taken from (kept in different locations etc), and so **are assigned individual occurrenceIDs** - i.e. identifiers for each individual item (tissue sample, DNA extract, etc) belonging to a record/accession. 
 
     * This means that each sample has a row in the occurrence table. **Think of occurrenceID more as identifying a piece of evidence for a species occurrence than the actual species occurrence itself.**
 
