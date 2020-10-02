@@ -1,3 +1,12 @@
+# NTNU
+
+A record of decisions taken when publishing NTNU DNA datasets:
+* Museum specimens (occurrence core, basisOfRecord=PreservedSpecimen) will be published in a separate dataset from material samples (occurrence core, basisOfRecord=MaterialSample), 
+* When publishing material samples, materialSampleID will be used as occurrenceID. This should be different from the occurrenceID used for the corresponding specimen.
+* A new organismID will be created for each individual organism, and used across both datasets (i.e. a material sample from bird x, which is also a preserved specimen, will have the same organismID)
+* Resource relationship will be used to indicate the relation between material sample and the related voucher specimen. This will create an explicit link between the two, which is missing when using organismID alone. The resourceRelationshipID will be a simple UUID and will not follow the example given in the GGBN guidelines. 
+
+# Corema
 ## Overview of the datasets 
 
 The collections management system Corema (https://www.coremadb.com/) is used to curate the DNA bank datasets at UiO's Natural History Museum. 
