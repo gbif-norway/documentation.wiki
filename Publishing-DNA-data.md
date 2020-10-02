@@ -1,6 +1,6 @@
 # NTNU
 
-A record of decisions taken when publishing NTNU DNA datasets:
+A record of decisions taken when publishing NTNU DNA datasets on the [the NTNU IPT](https://gbif.vm.ntnu.no/ipt/):
 * Museum specimens (occurrence core, basisOfRecord=PreservedSpecimen) will be published in a separate dataset from material samples (occurrence core, basisOfRecord=MaterialSample)
 * When publishing material samples, materialSampleID will be used as occurrenceID. This should be different from the occurrenceID used for the corresponding specimen
 * A new organismID will be created for each individual organism, and used across both datasets (i.e. a material sample from bird x, which is also a preserved specimen, will have the same organismID)
