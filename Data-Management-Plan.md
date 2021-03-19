@@ -19,7 +19,7 @@ Other DMP resources:
 
 ***
 
-# Data Management Plans for GBIF Norway
+# Data Management Plan for GBIF Norway
 
 (... under development)
 
