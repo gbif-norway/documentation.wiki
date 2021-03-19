@@ -15,3 +15,6 @@ The Research Council of Norway (Forskningsrådet) has prepared guidelines for [o
 Other DMP resources:
 * [NTNU has DMP guidelines here](https://innsida.ntnu.no/wiki/-/wiki/Norsk/Datah%C3%A5ndteringsplan)
 * [UiO has DMP guidelines here](https://www.uio.no/english/for-employees/support/research/research-data-management/data-management-plan/)
+
+
+(replacing the previous project at https://github.com/gbif-norway/data-management-plans)
