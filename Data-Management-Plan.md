@@ -17,4 +17,12 @@ Other DMP resources:
 * [UiO has DMP guidelines here](https://www.uio.no/english/for-employees/support/research/research-data-management/data-management-plan/)
 
 
+***
+
+# Data Management Plans for GBIF Norway
+
+(... under development)
+
+https://dmponline.dcc.ac.uk/plans/72635
+
 (replacing the previous project at https://github.com/gbif-norway/data-management-plans)
