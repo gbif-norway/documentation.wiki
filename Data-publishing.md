@@ -1,6 +1,6 @@
 While most data is published through various [IPT] instances, we also use the GBIF API to publish DwC-A files created using other tools.
 
-## Artskart
+## Artskart
 
 Note that in order for a dataset to import into Artskart the project name should be in datasetName. You will also need to manually notify Artsdatabanken that a new dataset has been added which should be included in Artskart, although this is supposed to be automated in the future.
 
