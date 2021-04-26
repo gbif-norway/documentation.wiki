@@ -1,5 +1,9 @@
 While most data is published through various [IPT] instances, we also use the GBIF API to publish DwC-A files created using other tools.
 
+## Artskart
+
+Note that in order for a dataset to import into Artskart the project name should be in datasetName. You will also need to manually notify Artsdatabanken that a new dataset has been added which should be included in Artskart, although this is supposed to be automated in the future.
+
 ## Protocol with absence data
 
 GBIF Norway doesn't publish absence data in sampling datasets. The reasoning: A scientist has gone out and done a systematic survey, and has noted e.g. 5 presences of species x at these points in time/space, and 20 absences at these points in time/space. However: 
