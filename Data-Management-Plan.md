@@ -10,7 +10,7 @@ The Research Council of Norway (Forskningsrådet) has prepared guidelines for [o
 
 * [Norwegian Centre for Research Data (NSD)](https://www.nsd.no/en/create-a-data-management-plan)
 * [Digital Curation Centre](https://dmponline.dcc.ac.uk/)
-* [easyDMP (data management plan)](https://www.sigma2.no/content/data-planning)
+* [easyDMP (data management plan)](https://www.sigma2.no/content/data-planning) - contains the NINA DMP plan template
 
 Other DMP resources:
 * [NTNU has DMP guidelines here](https://innsida.ntnu.no/wiki/-/wiki/Norsk/Datah%C3%A5ndteringsplan)
