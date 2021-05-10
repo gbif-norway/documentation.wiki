@@ -1,4 +1,10 @@
-While most data is published through various [IPT] instances, we also use the GBIF API to publish DwC-A files created using other tools.
+## Data publishers / organisations 
+
+Wherever possible, GBIF Norway aligns scientific Norwegian data publishers with institutes in: 
+* [ROR](https://ror.org/) - the Research Organization Registry is a community-led project to develop an open, sustainable, usable, and unique identifier for every research organization in the world.
+* [GRID](https://www.grid.ac/) - the Global Research Identifier Database is a free and openly available global database of research-related organisations
+
+If a scientific organisation does not have either a ROR or GRID ID, we encourage them to get one. We can determine which department/museum/herbarium is responsible for the data by linking the dataset to a collection in [GRSciCol](https://www.gbif.org/grscicoll/collection/search), via collectionID. 
 
 ## Artskart
 
@@ -17,6 +23,8 @@ GBIF Norway doesn't publish absence data in sampling datasets. The reasoning: A 
 Therefore we think it's not really helpful to publish the absence data explicitly. Hope that makes sense!
 
 ## endpoint.py
+
+While most data is published through various [IPT] instances, we also use the GBIF API to publish DwC-A files created using other tools.
 
 endpoint.py is a simple tool for interacting with the GBIF registry API through the command line:
 
