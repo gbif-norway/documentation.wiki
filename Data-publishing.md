@@ -20,7 +20,7 @@ GBIF Norway doesn't publish absence data in sampling datasets. The reasoning: A 
 
 3) Absences can be derived anyway if you have a list of species that the scientist was looking for in the study included in the metadata. 
 
-Therefore we think it's not really helpful to publish the absence data explicitly. Hope that makes sense!
+Therefore we think it's not really helpful to publish the absence data explicitly. 
 
 ## endpoint.py
 
