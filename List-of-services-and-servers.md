@@ -3,7 +3,7 @@ Our servers are:
  * **data.gbif.uio.no** (129.240.121.62) - VM running RHEL 7.3 - our database server, runs:
    * MySQL/MariaDB (for specify databases and some IPT datasets)
    * Postgres server for our postgres databases, location is /gbif/pgdata/11/data/, not /var/lib/pgsql/11
-   * Lighttpd, hosts the old Dugnad portal, old resolver (now removed), and Lars Erik's data exports to GGBN - TODO: move these to static.gbif.no instead
+   * Lighttpd, hosts the old Dugnad portal (currently offline), old resolver (now removed), and Lars Erik's data exports to GGBN - TODO: move these to static.gbif.no instead
  * **nhm-ala01.uio.no** (129.240.121.90) - VM running RHEL 7.3 - our web server
    * Contains all complex web apps requiring server side processing on docker containers
    * Uses [nginx-proxy](https://github.com/gbif-norway/nginx-proxy) as a reverse proxy for all docker containers
