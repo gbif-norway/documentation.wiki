@@ -4,6 +4,7 @@ Datasets should be archived directly into Zenodo.
 * Add any datasets archived to the GBIF-Norway group.
 * Use the helpdesk@gbif.no account to upload datasets so they are not linked to your personal account. 
 
+* NB! New versions of source data updated in the IPT should also be updated in Zenodo
 
 Previously, data archiving was done in GitHub and Zenodo, and worked as follows:
 
