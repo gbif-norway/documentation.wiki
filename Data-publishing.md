@@ -1,10 +1,15 @@
-## Data publishers / organisations 
+## Identifiers
+### Institutions/organisations 
 
 Wherever possible, GBIF Norway aligns scientific Norwegian data publishers with institutes in: 
 * [ROR](https://ror.org/) - the Research Organization Registry is a community-led project to develop an open, sustainable, usable, and unique identifier for every research organization in the world.
 * [GRID](https://www.grid.ac/) - the Global Research Identifier Database is a free and openly available global database of research-related organisations
 
 If a scientific organisation does not have either a ROR or GRID ID, we encourage them to get one. We can determine which department/museum/herbarium is responsible for the data by linking the dataset to a collection in [GRSciCol](https://www.gbif.org/grscicoll/collection/search), via collectionID. 
+
+### Personal identifiers for people
+
+We strongly recommend publishing data with populated `recordedByID` and `identifiedByID` fields. This will allow us to unambiguously credit and link people to specimens they have collected and identified.
 
 ## Artskart
 
