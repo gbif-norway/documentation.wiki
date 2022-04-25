@@ -14,7 +14,7 @@ We host our IPT instances (test, production, various biodata IPTs) on nhm-ala01.
 
 * If the IPT instance needs to grab data from SQLite or Oracle https://www.oracle.com/database/technologies/jdbc-ucp-122-downloads.html, add the JDBC driver as explained  [here](https://github.com/gbif/ipt/wiki/IPT2DatabaseConnection.wiki). This should be automated in `./data-directory/docker-entrypoint.sh`
 
-* The biodata IPTs have a slightly different set up, and are at e.g. https://ipt-biodata.gbif.no/armenia/. To update, stop the container, change the IPT version number in the Dockerfile, and build + run the container (with -d). Sometimes when updating these you are unable to log in for a while at first. I am not sure why, but this seems to resolve itself.
+* The biodata IPTs have a slightly different set up, and are at e.g. https://ipt-biodata.gbif.no/armenia/. To update, stop the container, change the IPT version number in the Dockerfile, and build + run the container (with -d). Sometimes when updating these you are unable to log in for a while at first. I am not sure why, but this seems to resolve itself. To add new users in bulk, edit the srv/datadir-[country]/config/users.xml file and touch /webapps/[country]/WEB-INF/web.xml, or restart the docker container.
 
 ## Troubleshooting
 
