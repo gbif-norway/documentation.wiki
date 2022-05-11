@@ -1,11 +1,12 @@
-Our servers are: 
- * a Raspberry Pi raspberrypi.local used for running an IPT for GBIF IPT training in remote areas with limited internet access. 
+Our server stuff: 
+ * a Raspberry Pi raspberrypi.local used for running an IPT for GBIF IPT training in remote areas with limited internet access. This is not functional at the moment.
  * **data.gbif.uio.no** (129.240.121.62) - VM running RHEL 7.3 - our database server, runs:
    * MySQL/MariaDB (for specify databases and some IPT datasets)
    * Postgres server for our postgres databases, location is /gbif/pgdata/11/data/, not /var/lib/pgsql/11
-   * Lighttpd, hosts the old Dugnad portal (currently offline), old resolver (now removed), and Lars Erik's data exports to GGBN - TODO: move these to static.gbif.no instead
- * **nhm-ala01.uio.no** (129.240.121.90) - VM running RHEL 7.3 - our web server
-   * Contains all complex web apps requiring server side processing on docker containers
+   * Lighttpd (now offline), hosted the old Dugnad portal (currently offline), old resolver (now removed), and Lars Erik's data exports to GGBN (now removed)
+ * **github pages** - Some github repos are client side only, so they are just hosted using github pages
+ * **nhm-ala01.uio.no** (129.240.121.90) - VM running RHEL 7.3 - our web server << soon to be replaced with digital ocean 
+   * Contains all web apps requiring server side processing - on docker containers
    * Uses [nginx-proxy](https://github.com/gbif-norway/nginx-proxy) as a reverse proxy for all docker containers
       * Requires docker network (`sudo docker network create nginx-proxy`), must be included in all docker container docker-compose.yml files
       * Whenever a new Docker container is added to this network, nginx-proxy sees the event through the socket, automatically creates the configuration file needed to route traffic, and restarts nginx to make the changes available immediately. The nginx-proxy looks for docker containers with the VIRTUAL_HOST variable enabled. In that variable you specify the destination, like blog.example.com or app.example.com. The proxy will see that person A has requested blog.example.com and will route/proxy their request to the correct container.
@@ -36,7 +37,7 @@ See https://www.gbif.no/services/ for public list. Simple webpages are deployed 
 | Radiolaria map         | Github pages           | Map of Kjell's collected radiolaria specimens for this dataset https://data.gbif.no/ipt/resource?r=radiolaria                                                                                                                                         | https://gbif-norway.github.io/radiolaria-map          | https://github.com/gbif-norway/radiolaria-map            |
 | QR code generator      | Web server - Docker    | Used to generate QR code labels                                                                                                                                                                                                                       | https://qr.gbif.no                                    | https://github.com/gbif-norway/qr-labels                 |
 | Static assets          | Web server - Docker    | Used to host some static assets, e.g. images for the IPT specimens, the Norvegiana data archive file, Repatriated data archive file, etc.                                                                                                             | https://static.gbif.no                                | https://github.com/gbif-norway/static-assets             |
-| LE GGBN data exports   | Data server - Lighttpd | Lars Erik's data exports for GGBN - should be moved to static assets server at some point                                                                                                                                                             | data.gbif.no/ggbn                                     |                                                          |                                 | -                                                        |
+| LE GGBN data exports   | Web server - Docker | Lars Erik's data exports for GGBN static.gbif.no                                     |                                                          |                                 | -                                                        |
 
 # Deprecated and old services
 
