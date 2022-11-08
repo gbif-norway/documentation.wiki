@@ -6,7 +6,7 @@ We are currently organized under the GEco research group, and the project portfo
 
 * Bio Geo Data gruppen = BiGD  ----> discarded
 
-* RED = Research Data Group (forkningsdatagruppen)
+* **RED = Research Data Group (forskningsdatagruppen)**
 * DaM = Data Management Group (datahånderingsgruppen)
 * RIG = Research data Infrastructure Group (forskningsdataifrastrukturgruppen)
 * DaSciG = Data Science Group (forskningsdatagruppen)
@@ -18,4 +18,4 @@ We are currently organized under the GEco research group, and the project portfo
 * Nat Hist dScience
 * BioGeoDataFlow
 * Nature and Machine
-* Machine Readable Nature
+* **MRN = Machine Readable Nature (maskinlesbar natur)**
