@@ -10,11 +10,11 @@ We are currently organized under the GEco research group, and the project portfo
 * RIG = Research data Infrastructure Group (forskningsdatainfrastrukturgruppen)
 
 ## Good group names?
-* DaSciG = Data Science Group (forskningsdatagruppen)
-* DaM = Data Management Group (datahånderingsgruppen)
 * Natural History Informatics Group
 * Natural History Data Facility
 * Natural History Information Facility
+* DaSciG = Data Science Group (forskningsdatagruppen)
+* DaM = Data Management Group (datahånderingsgruppen)
 
 ## More suggested group names?
 * Data Flow Group
