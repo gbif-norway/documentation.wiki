@@ -7,7 +7,7 @@ We are currently organized under the GEco research group, and the project portfo
 ## Top group names?
 * **RED = Research Data Group (forskningsdatagruppen)**
 * **MRN = Machine Readable Nature (forskningsgruppe for maskinlesbar natur)**
-* RIG = Research data Infrastructure Group (forskningsdataifrastrukturgruppen)
+* RIG = Research data Infrastructure Group (forskningsdatainfrastrukturgruppen)
 
 ## Good group names?
 * DaSciG = Data Science Group (forskningsdatagruppen)
