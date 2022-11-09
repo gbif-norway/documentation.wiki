@@ -5,8 +5,8 @@ Some with long-term lifetimes including the GBIF-node and DiSSCo. And many with 
 We are currently organized under the GEco research group, and the project portfolio for the GEco group itself is also growing! It is thus decided to explore establishing a new research group for biodiversity informatics. And we have been asked to set a name for the group:
 
 ## Top group name?
-* **MaRN = Machine Readable Nature (forskningsgruppe for maskinlesbar natur)**
-* Acronyms: MNR, MaRN, MaReN, ...
+* **MaNa = Machine Readable Nature (forskningsgruppe for maskinlesbar natur)**
+* Acronyms: MNR, MaRN, MaReN, MaNa ...
 
 ## Good group names?
 * RED = Research Data Group (forskningsdatagruppen)
