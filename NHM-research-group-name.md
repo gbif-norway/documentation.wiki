@@ -4,20 +4,21 @@ UiO-NHMO has now many biodiversity informatics projects including the GBIF-node,
 Some with long-term lifetimes including the GBIF-node and DiSSCo. And many with larger scope than any other research group at UiO-NHMO.
 We are currently organized under the GEco research group, and the project portfolio for the GEco group itself is also growing! It is thus decided to explore establishing a new research group for biodiversity informatics. And we have been asked to set a name for the group:
 
-## Top group names?
-* **RED = Research Data Group (forskningsdatagruppen)**
-* **MRN = Machine Readable Nature (forskningsgruppe for maskinlesbar natur)**
-* RIG = Research data Infrastructure Group (forskningsdatainfrastrukturgruppen)
+## Top group name?
+* **MaRN = Machine Readable Nature (forskningsgruppe for maskinlesbar natur)**
+* Acronyms: MNR, MaRN, MaReN, ...
 
 ## Good group names?
-* Natural History Informatics Group
+* RED = Research Data Group (forskningsdatagruppen)
+* RIG = Research data Infrastructure Group (forskningsdatainfrastrukturgruppen)
+* NaHIG = Natural History Informatics Group
 * Natural History Data Facility
 * Natural History Information Facility
-* DaSciG = Data Science Group (forskningsdatagruppen)
-* DaM = Data Management Group (datahånderingsgruppen)
+* NaDaSc = Nature Data Science Group (forskningsgruppe for naturdata)
+* NaDaM = Nature Data Management Group (datahånderingsgruppen)
 
 ## More suggested group names?
-* Data Flow Group
+* Nature Data Flow Group
 * Natural Diversity Data Flow
 * Nat Hist dScience
 * BioGeoDataFlow
