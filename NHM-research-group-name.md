@@ -6,7 +6,7 @@ We are currently organized under the GEco research group, and the project portfo
 
 ## Top group name?
 * **MaNa = Machine Readable Nature (forskningsgruppe for maskinlesbar natur)**
-* Acronyms: MaNa, MNR, MaRN, MaReN, M@N4! ...
+* Acronyms: MaNa, MNR, MaRN, MaReN, `M@N4!` ...
 
 ## Good group names?
 * RED = Research Data Group (forskningsdatagruppen)
