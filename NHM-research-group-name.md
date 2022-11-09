@@ -9,15 +9,18 @@ We are currently organized under the GEco research group, and the project portfo
 * Acronyms: MaNa, MNR, MaRN, MaReN, `M@N4!` ...
 
 ## Good group names?
-* RED = Research Data Group (forskningsdatagruppen)
-* RIG = Research data Infrastructure Group (forskningsdatainfrastrukturgruppen)
-* NaHIG = Natural History Informatics Group
-* Natural History Data Facility
-* Natural History Information Facility
+* NorBIF = Norwegian Biogeodiversity Information Facility
+* NaReD = Nature Research Data Group (forskningsgruppe for naturdata)
+* NIG = Nature Research data Infrastructure Group (forskningsgruppe for naturdata infrastruktur)
+* NHIG = Natural History Informatics Group
+* NaHIF = Natural History Information Facility
 * NaDaSc = Nature Data Science Group (forskningsgruppe for naturdata)
 * NaDaM = Nature Data Management Group (datahånderingsgruppen)
+* RED = Research Data Group (forskningsdatagruppen)
+* RIG = Research data Infrastructure Group (forskningsdatainfrastrukturgruppen)
 
 ## More suggested group names?
+* Natural History Data Facility
 * Nature Data Flow Group
 * Natural Diversity Data Flow
 * Nat Hist dScience
