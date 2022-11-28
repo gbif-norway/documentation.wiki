@@ -7,6 +7,17 @@ Wherever possible, GBIF Norway aligns scientific Norwegian data publishers with 
 
 If a scientific organisation does not have either a ROR or GRID ID, we encourage them to get one. We can determine which department/museum/herbarium is responsible for the data by linking the dataset to a collection in [GRSciCol](https://www.gbif.org/grscicoll/collection/search), via collectionID. 
 
+When we have datasets which have different institutions, but should be collectively grouped together (e.g. the Nansen Legacy Project datasets), we advise assigning them to a "network", see https://ipt.gbif.org/manual/en/ipt/2.6/manage-resources#networks. We can also assign a dataset to a network directly in the GBIF Registry
+https://registry.gbif.org/network/search. The ProjectID field is not the best solution, as it doesn't integrate well with the GBIF search and hosted portals. 
+
+For example, the Living Norway Ecological Data Network is adding their datasets to the Living Norway "network"
+https://registry.gbif.org/network/379a0de5-f377-4661-9a30-33dd844e7b9a
+https://www.gbif.org/network/379a0de5-f377-4661-9a30-33dd844e7b9a
+
+which are displayed in the Living Norway hosted portal based on this criteria (dataset in network)
+https://data.livingnorway.no/
+https://github.com/gbif/hp-living-norway
+
 ### Personal identifiers for people
 
 We strongly recommend publishing data with populated `recordedByID` and `identifiedByID` fields. This will allow us to unambiguously credit and link people to specimens they have collected and identified.
